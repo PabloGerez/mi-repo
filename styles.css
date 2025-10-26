@@ -1,0 +1,49 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, rgb(223, 95, 40)0%, rgb(136, 0, 255) 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.contenedor{
+    background-color: #ffffff3b;
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    box-shadow:  0 8px 32px rgba(0, 0, 0, 0.46);
+    border: 1px solid rgba(0, 0, 0, 0.158);
+    max-width: 600px;
+    width: 90%;
+}
+
+button {
+  font-size: 1.2em;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background-color: #ffffff59;
+  color: white;
+  transition: background-color 0.2s ease;
+}
+
+#numContador {
+    font-size: 10em;
+    font-weight: bold;
+}
+
+.botones {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
